@@ -46,6 +46,6 @@ for health screening I think missing a patient is worse than a false alarm.
 - pipeline.py - main script
 - Diabetes_Risk_Prediction.ipynb - my notebook with the experiments
 - Task 1 Report - the written report
-- backend/ and frontend/ - extra app (not part of Task 1)
+- backend/ and frontend/ -  app using streamlit + flask
 
 By Sandesh Subedi
